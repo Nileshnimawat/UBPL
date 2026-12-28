@@ -7,6 +7,7 @@ export interface TeamMember {
   description: string;
   experience: string;
   image: string;
+  phone: string;
 }
 
 export interface Service {

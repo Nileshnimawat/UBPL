@@ -68,11 +68,11 @@ const Contact = () => {
               <div>
                 <h3 className="text-lg font-medium">Address</h3>
                 <p className="text-gray-600">
-                  Slice-3, Flat No 521/A/G, Scheme-78,
+                  House No 133, Scheme No 114 Part 1,
                   <br />
-                  Aaranya Nagar, Scheme No-78,
+                  Vijay Nagar, Indore,
                   <br />
-                  Indore, MP – 452001, India
+                  Madhya Pradesh – 452010, India
                 </p>
               </div>
             </div>
@@ -85,7 +85,7 @@ const Contact = () => {
               <div>
                 <h3 className="text-lg font-medium">Phone</h3>
                 <p className="text-gray-600">Mr. Alok Ranjan – 7869977333</p>
-                <p className="text-gray-600">Mr. Sandeep Kumar – 9457635747</p>
+                <p className="text-gray-600">Ms. Archana Ranjan – 9131036202</p>
               </div>
             </div>
 
@@ -96,7 +96,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3 className="text-lg font-medium">Email</h3>
-                <p className="text-blue-600">ubpl.business@gmail.com</p>
+                <p className="text-blue-600">utishtabpl@utishtabpl.com</p>
               </div>
             </div>
           </div>

@@ -40,13 +40,10 @@ const WhoWeAre = () => {
         >
           <div className="transition-all duration-300 hover:text-[#1976a3] text-sm sm:text-md lg:text-lg">
             <p className="mb-4">
-              <strong className="text-blue-800">Utishta Bharata Private Limited (UBPL)</strong> is a leading civil and telecommunication infrastructure company with operations spanning across Madhya Pradesh, Bihar, Uttar Pradesh, and Chhattisgarh.
+              <strong className="text-blue-800">Utishta Bharata Private Limited (UBPL)</strong> is a leading civil and telecommunication infrastructure company with operations spanning across Madhya Pradesh, Uttar Pradesh, Bihar, Chhattisgarh, Odisha, Jharkhand, and West Bengal.
             </p>
             <p className="mb-4">
-              Established in 2017, UBPL has successfully built a reputation for delivering high-quality projects in telecom infrastructure, optical fiber cable (OFC), civil and electrical construction, gas pipelines, roads, and buildings. Despite tough competition, the company has grown significantly within just 5+ years.
-            </p>
-            <p>
-              UBPL has also ventured into the domain of <strong>Skill Development</strong> in response to the national call to build a skilled India. With a passionate team and state-of-the-art training facilities, the company is making meaningful contributions toward nation-building.
+              Established in 2017, UBPL has successfully built a reputation for delivering high-quality projects in telecom infrastructure, optical fiber cable (OFC), civil and electrical construction, gas pipelines, roads, and buildings. Despite tough competition, the company has grown significantly since its founding.
             </p>
           </div>
         </div>

@@ -95,11 +95,11 @@ const Services = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 sm:gap-6">
+          <div className="flex flex-wrap justify-center gap-4 sm:gap-6">
             {serviceAreas.map((state, index) => (
               <div
                 key={index}
-                className="bg-white rounded-lg p-4 text-center shadow-sm hover:shadow-md transition"
+                className="bg-white rounded-lg p-4 text-center shadow-sm hover:shadow-md transition w-[calc(50%-0.5rem)] sm:w-[calc(33.333%-1rem)] md:w-[calc(25%-1.125rem)]"
               >
                 <p className="font-medium text-gray-900">{state}</p>
               </div>

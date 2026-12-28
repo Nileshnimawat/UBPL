@@ -71,7 +71,7 @@ const ContactsSection = () => {
                 <div className="flex items-center mb-3">
                   <div className="w-3 h-3 bg-blue-500 rounded-full mr-3 animate-pulse"></div>
                   <h2 className="text-blue-600 text-sm sm:text-lg font-bold tracking-wide uppercase">
-                    Registered & Corporate Office
+                    Office Address
                   </h2>
                 </div>
                 <h3 className="text-gray-800 text-xl sm:text-2xl font-semibold">
@@ -85,10 +85,10 @@ const ContactsSection = () => {
                   <div className="w-5 h-5 bg-blue-500 rounded-full mr-3 mt-1 flex-shrink-0"></div>
                   <div>
                     <p className="mb-1 font-medium">
-                      Slice-3, Flat No 521/A/G, Scheme-78, Aaranya Nagar,
+                      House No 133, Scheme No 114 Part 1, Vijay Nagar,
                     </p>
                     <p className="font-medium">
-                      Indore, Madhya Pradesh – 452001, India
+                      Indore, Madhya Pradesh – 452010, India
                     </p>
                   </div>
                 </div>
@@ -100,7 +100,7 @@ const ContactsSection = () => {
                       Phone: Mr. Alok Ranjan – 7869977333
                     </p>
                     <p className="font-medium">
-                      Mr. Sandeep Kumar – 9457635747
+                      Ms. Archana Ranjan – 9131036202
                     </p>
                   </div>
                 </div>
@@ -113,10 +113,10 @@ const ContactsSection = () => {
                   <p className="text-gray-700 font-medium">Email Id:</p>
                 </div>
                 <a
-                  href="mailto:ubpl.business@gmail.com"
+                  href="mailto:utishtabpl@utishtabpl.com"
                   className="text-blue-600 hover:text-blue-700 transition-colors duration-300 text-sm sm:text-lg font-semibold ml-8 hover:underline break-all"
                 >
-                  ubpl.business@gmail.com
+                  utishtabpl@utishtabpl.com
                 </a>
               </div>
 

@@ -8,21 +8,24 @@ export const Milestones : Array<miltestone>  = [
   { year: 2018, description: 'Expanded operations in telecom infrastructure across Madhya Pradesh and Bihar.' },
   { year: 2019, description: 'Successfully delivered major OFC laying projects for Tata Projects and Sterlite Technologies.' },
   { year: 2020, description: 'Ventured into civil & electrical construction and pipeline laying projects.' },
-  { year: 2021, description: 'Turnover reached ₹8.44 Cr; also initiated skill development projects in response to national call.' },
+  { year: 2021, description: 'Annual turnover reached ₹8.44 Cr.' },
   { year: 2022, description: 'Focused expansion in Chhattisgarh and Uttar Pradesh; annual turnover ₹6.14 Cr.' },
   { year: 2023, description: 'Delivered 1310+ Km/Mtr in infra projects including JJM and OFC; turnover ₹10.06 Cr.' },
   { year: 2024, description: 'Strengthened client base with L&T, PNC Infratech, Rudra Gas, and Kalpatru Projects.' },
+  { year: 2025, description: 'Secured major optical fiber projects with Airtel, along with work for Jio and Indus Towers.' },
+  { year: 2026, description: 'Expanded operations into Odisha, Jharkhand, and West Bengal.' },
 ];
 
 export const teamMembers: TeamMember[] = [
   {
     id: 1,
-    name: "Mr. Sandeep Kumar",
-    position: "Director – Operations & Execution",
+    name: "Mr. Alok Ranjan",
+    position: "Founder & Director",
     description:
-      "With 10+ years of experience in telecom infrastructure, Mr. Sandeep Kumar has played a pivotal role in UBPL’s rapid expansion. He heads execution, monitoring, and nationwide skill development initiatives. A tough taskmaster and leader by example.",
-    experience: "10+ years",
-    image: "/founders/1.jpg",
+      "With 20+ years of experience in the industry, Mr. Alok Ranjan leads UBPL’s vision, growth, and project delivery. His hands-on leadership and focus on quality and timely execution have helped the company build lasting relationships with leading telecom and infrastructure companies.",
+    experience: "20+ years",
+    image: "/founders/alok.jpg",
+    phone: "7869977333",
   },
   {
     id: 2,
@@ -32,6 +35,7 @@ export const teamMembers: TeamMember[] = [
       "An energetic professional with over 10 years in telecom services, Ms. Archana is known for unlocking business opportunities and driving results. Awarded by key partners for excellent execution and leadership.",
     experience: "10+ years",
     image: "/founders/2.jpg",
+    phone: "9131036202",
   },
 ];
 
@@ -63,14 +67,6 @@ export const services : Service[] = [
   },
   {
     id: 4,
-    title: "Skill Development",
-    description:
-      "Government-aligned training initiatives across various trades and sectors to empower youth and rural populations.",
-    features: ["PMKVY Courses", "Skill Labs", "Placement Focus", "Rural Empowerment"],
-    image: "/Service/skill.jpg",
-  },
-  {
-    id: 5,
     title: "Solar Projects",
     description:
       "Installation of solar infrastructure in line with renewable energy goals under state and central government initiatives.",
@@ -97,17 +93,17 @@ export const projects : Project[] = [
   },
   {
     id: 2,
-    title: "Skill Development Program",
-    location: "Madhya Pradesh & UP",
-    duration: "2021–2023",
-    client: "NSDC",
+    title: "Airtel Optical Fiber Network",
+    location: "Odisha & West Bengal",
+    duration: "2025",
+    client: "Bharti Airtel",
     description:
-      "Skill development centers established in multiple districts to train youth under PMKVY.",
+      "Large-scale optical fiber cable (OFC) work for Airtel across Odisha and West Bengal.",
     details:
-      "UBPL trained over 1500+ youth in rural areas with job-linked training in construction, telecom, and electrical sectors.",
-    features: ["1500+ Trainees", "NSDC Certified", "Placement Support"],
-    status: "Completed",
-    image: "/projects/skill.jpg",
+      "Awarded in 2025, this is one of UBPL's major telecom projects, covering optical fiber laying to strengthen network connectivity in both states.",
+    features: ["OFC Laying", "Telecom Infrastructure", "Multi-State Execution"],
+    status: "Ongoing",
+    image: "/footer/2.jpeg",
   },
 ];
 
@@ -117,6 +113,9 @@ export const serviceAreas: string[] = [
   "Uttar Pradesh",
   "Bihar",
   "Chhattisgarh",
+  "Odisha",
+  "Jharkhand",
+  "West Bengal",
 ];
 
 
@@ -182,6 +181,21 @@ export const machineryData : Machinery[] = [
 
 
   export const Clients: Array<clients> = [
+    {
+      name: "Bharti Airtel Ltd",
+      category: "Telecom Infrastructure",
+      logo: "/logos/airtel.png",
+    },
+    {
+      name: "Reliance Jio Infocomm Ltd",
+      category: "Telecom Infrastructure",
+      logo: "/logos/jio.jpg",
+    },
+    {
+      name: "Indus Towers Ltd",
+      category: "Telecom Infrastructure",
+      logo: "/logos/indus.jpg",
+    },
     {
       name: "Tata Project Limited",
       category: "Telecom Infrastructure",

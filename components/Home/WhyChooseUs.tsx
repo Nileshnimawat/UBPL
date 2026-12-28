@@ -4,8 +4,8 @@ import { useState, useEffect } from "react";
 const reasons : string[] = [
   "Proven expertise in telecom, civil, and electrical infrastructure across multiple states.",
   "Timely project execution with a commitment to quality deliverables.",
-  "Diversified verticals: OFC, solar, gas pipelines, roads, and skill development.",
-  "Associated with industry leaders like Tata Projects, L&T, and Sterlite Technologies.",
+  "Diversified verticals: OFC, solar, gas pipelines, and roads.",
+  "Associated with industry leaders like Airtel, Jio, Indus Towers, Tata Projects, L&T, and Sterlite Technologies.",
   "Driven by a team of experienced professionals with over 10-15 years in the field.",
 ];
 

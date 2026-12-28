@@ -12,7 +12,6 @@ const services : Array<serviceTypes> = [
   { title: "Civil & Electrical Construction", icon: "🏗️" },
   { title: "Gas Pipelines", icon: "🔥" },
   { title: "Solar Projects", icon: "☀️" },
-  { title: "Skill Development", icon: "🎓" },
 ];
 
 const WhatWeDo = () => {
@@ -66,12 +65,12 @@ const WhatWeDo = () => {
           }`}
           style={{ transitionDelay: "0.2s" }}
         >
-          Our diverse verticals span across telecom, construction, energy, and
-          skilling to serve India&apos;s growing infrastructure needs.
+          Our diverse verticals span across telecom, construction, and energy
+          to serve India&apos;s growing infrastructure needs.
         </h3>
 
         {/* Service Cards */}
-        <div className="flex flex-wrap justify-evenly gap-8">
+        <div className="flex flex-wrap justify-center max-w-[850px] mx-auto gap-8">
           {services.map((item, i) => (
             <div
               key={i}
