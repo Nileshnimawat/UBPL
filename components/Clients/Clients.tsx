@@ -47,7 +47,7 @@ const Clients = () => {
   return (
     <div className="bg-gray-50 min-h-screen">
       {/* Header */}
-      <div className="shadow-sm bg-gray-600">
+      <div className="bg-gradient-to-r from-blue-950 to-blue-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <h1 className="text-4xl font-bold text-white sm:text-5xl">Our Clients</h1>
           <p className="mt-4 text-xl text-blue-100 max-w-2xl">
@@ -65,7 +65,7 @@ const Clients = () => {
                 <TabsTrigger
                   key={category}
                   value={category}
-                  className="px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 data-[state=active]:bg-gradient-to-r data-[state=active]:from-blue-500 data-[state=active]:to-purple-600 data-[state=active]:text-white data-[state=active]:shadow-md"
+                  className="px-5 py-2 rounded-full text-sm font-medium transition-all duration-300 data-[state=active]:bg-gradient-to-r data-[state=active]:from-blue-500 data-[state=active]:to-blue-700 data-[state=active]:text-white data-[state=active]:shadow-md"
                 >
                   {category}
                 </TabsTrigger>
@@ -109,7 +109,7 @@ const Clients = () => {
 
       {/* Trust Section */}
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
-        <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-3xl p-6 sm:p-12 text-white text-center shadow-2xl overflow-hidden relative">
+        <div className="bg-gradient-to-r from-blue-900 to-blue-700 rounded-3xl p-6 sm:p-12 text-white text-center shadow-2xl overflow-hidden relative">
           <div className="absolute inset-0 opacity-30 bg-[url('data:image/svg+xml,%3Csvg width=60 height=60 viewBox=0 0 60 60 xmlns=http://www.w3.org/2000/svg%3E%3Cg fill=none fill-rule=evenodd%3E%3Cg fill=%23ffffff fill-opacity=0.1%3E%3Cpath d=M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')]"></div>
 
           <div className="relative z-10">
@@ -131,7 +131,7 @@ const Clients = () => {
                 <p className="text-blue-100">Building lasting relationships through trust and reliability.</p>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <TrendingUp className="w-12 h-12 mx-auto mb-4 text-purple-300" />
+                <TrendingUp className="w-12 h-12 mx-auto mb-4 text-blue-200" />
                 <h3 className="text-xl font-semibold mb-2">Innovation</h3>
                 <p className="text-blue-100">Leading the industry with cutting-edge solutions and technology.</p>
               </div>

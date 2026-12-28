@@ -12,7 +12,7 @@ const Machinery = () => {
     <div className="min-h-screen bg-gray-50">
       {/* Header Section */}
      {/* Header Section */}
-      <div className="shadow-sm bg-gray-600">
+      <div className="bg-gradient-to-r from-blue-950 to-blue-800">
         <div className="max-w-7xl mx-auto px-4 py-16">
           <h1 className="text-4xl font-bold text-white sm:text-5xl">Join Our Team</h1>
           <p className="mt-4 text-lg text-gray-200">

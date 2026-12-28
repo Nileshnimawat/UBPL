@@ -40,7 +40,7 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Header */}
-      <div className="shadow-sm bg-gray-600">
+      <div className="bg-gradient-to-r from-blue-950 to-blue-800">
         <div className="max-w-7xl mx-auto px-4 py-16">
           <h1 className="text-4xl font-bold text-white sm:text-5xl">
             Contact Us
@@ -62,7 +62,7 @@ const Contact = () => {
           <div className="space-y-6">
             {/* Address */}
             <div className="flex items-start">
-              <div className="w-6 h-6 bg-gray-600 rounded-full flex items-center justify-center text-white mr-4">
+              <div className="w-6 h-6 bg-blue-800 rounded-full flex items-center justify-center text-white mr-4">
                 📍
               </div>
               <div>
@@ -79,7 +79,7 @@ const Contact = () => {
 
             {/* Phone */}
             <div className="flex items-start">
-              <div className="w-6 h-6 bg-gray-600 rounded-full flex items-center justify-center text-white mr-4">
+              <div className="w-6 h-6 bg-blue-800 rounded-full flex items-center justify-center text-white mr-4">
                 📞
               </div>
               <div>
@@ -91,7 +91,7 @@ const Contact = () => {
 
             {/* Email */}
             <div className="flex items-start">
-              <div className="w-6 h-6 bg-gray-600 rounded-full flex items-center justify-center text-white mr-4">
+              <div className="w-6 h-6 bg-blue-800 rounded-full flex items-center justify-center text-white mr-4">
                 ✉️
               </div>
               <div>
@@ -178,7 +178,7 @@ const Contact = () => {
             </div>
             <button
               type="submit"
-              className="w-full bg-gray-700 text-white py-3 rounded-md hover:bg-gray-800"
+              className="w-full bg-blue-800 text-white py-3 rounded-md hover:bg-blue-900"
             >
               Send Message
             </button>
