@@ -13,13 +13,8 @@ const ContactsSection = () => {
   }, []);
 
   return (
-    <div className="bg-gradient-to-br from-gray-50 to-gray-100 py-16 sm:py-20 px-4 sm:px-6 relative overflow-hidden">
-      {/* Background decorative elements */}
-      <div className="absolute top-10 right-10 w-20 h-20 sm:w-32 sm:h-32 bg-blue-100 rounded-full opacity-20 animate-pulse"></div>
-      <div className="absolute bottom-20 left-8 w-16 h-16 sm:w-24 sm:h-24 bg-orange-100 rounded-full opacity-30 animate-bounce"></div>
-      <div className="absolute top-1/2 right-1/4 w-12 h-12 sm:w-16 sm:h-16 bg-gray-200 rounded-full opacity-40 animate-pulse"></div>
-
-      <div className="max-w-6xl mx-auto relative z-10">
+    <div className="bg-white border-t border-gray-200 py-14 lg:py-20 px-4 sm:px-6 relative overflow-hidden">
+      <div className="max-w-7xl mx-auto relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Side */}
           <div
@@ -29,25 +24,10 @@ const ContactsSection = () => {
                 : "opacity-0 -translate-x-8"
             }`}
           >
-            {/* Large Background Number */}
-            <div className="absolute -top-8 -left-4 text-7xl sm:text-9xl font-bold text-gray-100 -z-10 transition-all duration-500 hover:text-gray-200 hover:scale-105">
-              04
-            </div>
-
-            {/* Orange Banner */}
-            <div className="relative mb-6 sm:mb-8 group">
-              <div className="bg-gradient-to-r from-blue-700 to-blue-800 text-white font-bold text-md sm:text-lg px-6 sm:px-8 py-2 sm:py-4 inline-block transform -skew-x-12 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
-                <span className="transform skew-x-12 inline-block">OUR</span>
-              </div>
-            </div>
-
-            {/* Main Title */}
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-8 sm:mb-12 tracking-tight hover:text-gray-800 transition-colors duration-300">
-              CONTACTS
-            </h1>
-
-            {/* Decorative underline */}
-            <div className="w-24 h-1 bg-gradient-to-r from-orange-500 to-blue-500 rounded-full mb-8 animate-pulse"></div>
+            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900">
+              Contact us
+            </h2>
+            <div className="w-14 h-1 bg-orange-500 mt-4 mb-8 rounded-full"></div>
 
             {/* Decorative Quote */}
             <div className="bg-white/60 backdrop-blur-sm p-5 sm:p-6 rounded-xl border-l-4 border-blue-600 shadow-md hover:shadow-lg transition-all duration-300 hover:scale-[1.02]">
@@ -133,20 +113,6 @@ const ContactsSection = () => {
           </div>
         </div>
 
-        {/* Bottom Decorative Element */}
-        <div
-          className={`flex justify-center mt-16 sm:mt-20 transition-all duration-800 ease-out ${
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-          }`}
-          style={{ transitionDelay: "0.4s" }}
-        >
-          <div className="relative group">
-            <div className="w-12 h-12 sm:w-16 sm:h-16 border-4 border-blue-400 rotate-45 flex items-center justify-center hover:border-blue-500 transition-all duration-300 hover:scale-110 cursor-pointer">
-              <div className="w-6 h-6 sm:w-8 sm:h-8 bg-gradient-to-br from-blue-700 to-blue-800 rotate-45 group-hover:from-blue-700 group-hover:to-blue-800 transition-all duration-300"></div>
-            </div>
-            <div className="absolute inset-0 w-12 h-12 sm:w-16 sm:h-16 border-4 border-blue-500 rotate-45 animate-ping opacity-30"></div>
-          </div>
-        </div>
       </div>
     </div>
   );

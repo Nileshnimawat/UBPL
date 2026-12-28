@@ -17,7 +17,7 @@ const Projects = () => {
   return (
     <div className="min-h-screen bg-gray-50 flex flex-col">
       {/* Header */}
-      <div className="bg-gray-600 shadow-sm">
+      <div className="bg-gradient-to-r from-blue-950 to-blue-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16  text-left">
           <h1 className="text-3xl sm:text-5xl font-bold text-white">
             Our Projects

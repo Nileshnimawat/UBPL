@@ -73,21 +73,21 @@ const ClientsSection = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white px-4 sm:px-6">
-      <div className="max-w-7xl mx-auto py-16">
+    <div className="bg-gray-50 px-4 sm:px-6">
+      <div className="max-w-7xl mx-auto py-14 lg:py-20">
         {/* Header */}
         <div
           className={`text-center mb-12 transform transition-all duration-700 ${
             isVisible ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
           }`}
         >
-          <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-            Our Clients
-          </h1>
+          <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+            Our clients
+          </h2>
           <p className="text-base sm:text-lg text-gray-600 mb-6">
             Trusted partnerships across infrastructure sectors
           </p>
-          <div className="w-16 h-1 bg-blue-600 mx-auto rounded-full"></div>
+          <div className="w-14 h-1 bg-orange-500 mx-auto rounded-full"></div>
         </div>
 
         {/* Filter Buttons */}
@@ -118,7 +118,7 @@ const ClientsSection = () => {
 
         {/* Client Grid */}
         <div
-          className={`grid grid-cols-2  sm:grid-cols-2 lg:grid-cols-4 gap-2 ld:gap-6 mb-8 sm:mb-10 lg: transition-all duration-300 ${
+          className={`grid grid-cols-2  sm:grid-cols-2 lg:grid-cols-4 gap-3 lg:gap-6 mb-8 sm:mb-10 transition-all duration-300 ${
             animatingCards
               ? "opacity-0 translate-y-2"
               : "opacity-100 translate-y-0"
@@ -133,8 +133,8 @@ const ClientsSection = () => {
                 animationFillMode: "both",
               }}
             >
-              <CardHeader className="lg:pb-4">
-                <div className="h-24 sm:h-32 bg-gray-100 rounded-lg flex items-center justify-center overflow-hidden lg:mb-4 group-hover:bg-gray-200 transition-colors duration-300">
+              <CardHeader className="px-4 sm:px-6">
+                <div className="h-24 sm:h-32 bg-white flex items-center justify-center overflow-hidden">
                   <Image
                     src={client.logo}
                     alt={`${client.name} logo`}
@@ -145,12 +145,12 @@ const ClientsSection = () => {
                 </div>
               </CardHeader>
 
-              <CardContent className="pt-0 text-center">
+              <CardContent className="px-3 sm:px-6 pt-0 text-center">
                 <CardTitle className="text-base sm:text-lg mb-3 group-hover:text-blue-600 transition-colors duration-300">
                   {client.name}
                 </CardTitle>
                 <Badge
-                  className={`text-xs lg:px-3 py-1 rounded-full border ${getCategoryColor(
+                  className={`text-[11px] sm:text-xs px-2 lg:px-3 py-1 rounded-full border ${getCategoryColor(
                     client.category
                   )} transition-all duration-300`}
                 >

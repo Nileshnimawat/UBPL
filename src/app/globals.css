@@ -120,3 +120,17 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Home page: light signal moving through a fiber line */
+.fiber-signal {
+  animation: fiber-signal 4s linear infinite;
+}
+
+@keyframes fiber-signal {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(400%);
+  }
+}

@@ -4,7 +4,7 @@ import React from 'react';
 
 const CallToAction = () => {
   return (
-    <div className="bg-gray-600 py-16">
+    <div className="bg-blue-950 py-14">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         {/* Title */}
         <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
