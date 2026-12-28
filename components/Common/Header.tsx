@@ -30,11 +30,11 @@ const Navbar: React.FC = () => {
             <div className="flex flex-wrap gap-4 items-center">
               <div className="flex items-center gap-2">
                 <FaPhoneAlt className="text-xs flex-shrink-0" />
-                <span>+91 – 7869977333, 9457635747</span>
+                <span>+91 – 7869977333, 9131036202</span>
               </div>
               <div className="flex items-center gap-2">
                 <MdEmail className="text-sm flex-shrink-0" />
-                <span>ubpl.business@gmail.com</span>
+                <span>utishtabpl@utishtabpl.com</span>
               </div>
               <div className="flex items-center gap-2">
                 <FaClock className="text-xs flex-shrink-0" />
@@ -52,7 +52,7 @@ const Navbar: React.FC = () => {
               </div>
               <div className="flex items-center gap-2">
                 <MdEmail className="text-sm flex-shrink-0" />
-                <span className="truncate">ubpl.business@gmail.com</span>
+                <span className="truncate">utishtabpl@utishtabpl.com</span>
               </div>
             </div>
             <div className="hidden sm:flex items-center gap-2 text-xs">

@@ -2,7 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
-import { TrendingUp, Award, MapPin } from "lucide-react";
+import { TrendingUp, Award, MapPin, Phone } from "lucide-react";
 import CallToAction from "../CallToAction";
 
 import { teamMembers } from "../utils";
@@ -37,13 +37,14 @@ const AboutUs: React.FC = () => {
                   <strong>Utishta Bharata Private Limited (UBPL)</strong> is a
                   leading civil and telecommunication infrastructure company
                   with its registered office at Madhya Pradesh and significant
-                  presence in Madhya Pradesh, Bihar, UP and Chhattisgarh.
+                  presence in Madhya Pradesh, Uttar Pradesh, Bihar,
+                  Chhattisgarh, Odisha, Jharkhand, and West Bengal.
                   Despite tough competition in the field of telecom, it has
-                  touched several milestones in a span of 5+ years. A bunch of
+                  touched several milestones since 2017. A bunch of
                   committed professionals with their prime objective to create
                   world– class civil and telecom infrastructure, have turned
-                  this organization into a major force to reckon with in as many
-                  as three states
+                  this organization into a major force to reckon with across
+                  seven states.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
                   Its philosophy of quality deliverables and true professionalism has enabled
@@ -107,6 +108,13 @@ const AboutUs: React.FC = () => {
                   <p className="text-gray-600 leading-relaxed text-sm lg:text-lg">
                     {member.description}
                   </p>
+                  <a
+                    href={`tel:+91${member.phone}`}
+                    className="mt-4 inline-flex items-center gap-2 text-blue-600 hover:text-blue-800 font-medium w-fit"
+                  >
+                    <Phone className="w-5 h-5" />
+                    <span>+91 {member.phone}</span>
+                  </a>
                 </div>
               </div>
             ))}
@@ -122,31 +130,45 @@ const AboutUs: React.FC = () => {
               Financial Performance
             </h2>
             <p className="mt-4 text-lg text-gray-600">
-              Consistent growth and delivery over the years
+              Our annual turnover over the years
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="bg-white rounded-lg p-6 shadow-md text-center">
+          <div className="flex flex-wrap justify-center gap-6">
+            <div className="bg-white rounded-lg p-6 shadow-md text-center w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(20%-1.2rem)]">
               <TrendingUp className="w-12 h-12 text-green-600 mx-auto mb-4" />
               <h3 className="text-2xl font-bold text-gray-900 mb-2">
                 ₹8.44 Cr
               </h3>
               <p className="text-gray-600">FY 2021–22 Turnover</p>
             </div>
-            <div className="bg-white rounded-lg p-6 shadow-md text-center">
+            <div className="bg-white rounded-lg p-6 shadow-md text-center w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(20%-1.2rem)]">
               <Award className="w-12 h-12 text-blue-600 mx-auto mb-4" />
               <h3 className="text-2xl font-bold text-gray-900 mb-2">
                 ₹6.14 Cr
               </h3>
               <p className="text-gray-600">FY 2022–23 Turnover</p>
             </div>
-            <div className="bg-white rounded-lg p-6 shadow-md text-center">
+            <div className="bg-white rounded-lg p-6 shadow-md text-center w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(20%-1.2rem)]">
               <MapPin className="w-12 h-12 text-purple-600 mx-auto mb-4" />
               <h3 className="text-2xl font-bold text-gray-900 mb-2">
                 ₹10.06 Cr
               </h3>
               <p className="text-gray-600">FY 2023–24 Turnover</p>
+            </div>
+            <div className="bg-white rounded-lg p-6 shadow-md text-center w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(20%-1.2rem)]">
+              <TrendingUp className="w-12 h-12 text-orange-600 mx-auto mb-4" />
+              <h3 className="text-2xl font-bold text-gray-900 mb-2">
+                ₹11 Cr
+              </h3>
+              <p className="text-gray-600">FY 2024–25 Turnover</p>
+            </div>
+            <div className="bg-white rounded-lg p-6 shadow-md text-center w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(20%-1.2rem)]">
+              <Award className="w-12 h-12 text-teal-600 mx-auto mb-4" />
+              <h3 className="text-2xl font-bold text-gray-900 mb-2">
+                ₹10 Cr
+              </h3>
+              <p className="text-gray-600">FY 2025–26 Turnover</p>
             </div>
           </div>
         </div>

@@ -119,9 +119,9 @@ const Footer = () => {
             <p className="text-justify leading-relaxed text-sm sm:text-[15px] lg:text-base">
               Utishta Bharata Private Limited (UBPL) is a leading civil and
               telecom infrastructure company with a strong presence across
-              Madhya Pradesh, Bihar, Uttar Pradesh, and Chhattisgarh. We
-              specialize in OFC, solar, pipeline, road, and skill development
-              projects.
+              Madhya Pradesh, Uttar Pradesh, Bihar, Chhattisgarh, Odisha,
+              Jharkhand, and West Bengal. We specialize in OFC, solar,
+              pipeline, and road projects.
             </p>
           </div>
         </div>
